@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests-primary.dia",
+    "emit-module-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests-primary-emit-module.dia",
+    "pch" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests-primary.swiftdeps"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/test_entry_point.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/test_entry_point.dia",
+    "index-unit-output-path" : "/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/test_entry_point.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/test_entry_point~partial.swiftmodule"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/Tests/MobileAgentKitTests/MobileAgentKitTests.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests.dia",
+    "index-unit-output-path" : "/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-agent-kit/ios/.build/out/Intermediates.noindex/MobileAgentKit.build/Debug/MobileAgentKitTests-p.build/Objects-normal/arm64/MobileAgentKitTests~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,4 @@
+module MobileAgentKit {
+header "MobileAgentKit-Swift.h"
+export *
+}

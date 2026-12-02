@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.mobileagents.agentkit.MobileAgentKitTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-01T18:49:46.905Z" hostname="Farooqs-MS-MacBook-Pro.local" time="0.042">
+  <properties/>
+  <testcase name="retriesTransientStepFailure()" classname="dev.mobileagents.agentkit.MobileAgentKitTest" time="0.031"/>
+  <testcase name="executesSagaCompensationAndTimeTravelFork()" classname="dev.mobileagents.agentkit.MobileAgentKitTest" time="0.008"/>
+  <testcase name="recoversFromOSSuspensionIdempotently()" classname="dev.mobileagents.agentkit.MobileAgentKitTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
